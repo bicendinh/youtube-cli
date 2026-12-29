@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=65.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "youtube-cli"
+version = "0.1.0"
+description = "Reusable YouTube Data API v3 CLI for uploading, checking, and scheduling videos and batches."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+dependencies = [
+    "google-api-python-client>=2.100.0",
+    "google-auth-oauthlib>=1.0.0",
+]
+
+[project.scripts]
+youtube-cli = "youtube_cli.cli:entrypoint"
+
+[project.urls]
+Repository = "https://github.com/bicendinh/youtube-cli"
+
+[tool.setuptools.packages.find]
+where = ["src"]

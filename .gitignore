@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.local/
+build/
+dist/
+.DS_Store
+.pytest_cache/
+
+# Local credentials & project-specific configs (never commit)
+client.json
+token.json
+client_secret*.json
+youtube-cli.json
+.env
+.env.*

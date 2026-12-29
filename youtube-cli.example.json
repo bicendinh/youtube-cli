@@ -1,0 +1,16 @@
+{
+  "channel_id": "UC_YOUR_CHANNEL_ID",
+  "auth_dir": ".local/youtube",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "default_time": "08:00",
+  "default_language": "en-US",
+  "default_audio_language": "en-US",
+  "caption_name": "English",
+  "category_id": "24",
+  "url_format": "https://www.youtube.com/shorts/{video_id}",
+  "require_review": true,
+  "publishable_statuses": [
+    "sample_target_review_passed",
+    "best_effort_limited"
+  ]
+}
